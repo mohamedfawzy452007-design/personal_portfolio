@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المشاريع | محمد فوزي محمد مصطفى</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">محمد <span>فوزي</span></a>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link ">الرئيسية</a></li>
+<li><a href="about.html" class="nav-link ">عني والمهارات</a></li>
+<li><a href="projects.html" class="nav-link active">المشاريع</a></li>
+<li><a href="project-detail.html" class="nav-link ">تفاصيل مشروع</a></li>
+<li><a href="contact.html" class="nav-link ">تواصل معي</a></li>
+
+      </ul>
+      <button id="themeToggle" class="theme-btn" aria-label="تبديل الوضع الليلي" title="تبديل الوضع">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </nav>
+  </div>
+</header>
+  <main>
+    <section class="page-header">
+  <div class="container">
+    <h1>معرض المشاريع</h1>
+    <p>مجموعة من أبرز الأعمال والتطبيقات التي قمت بتنفيذها</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+      <button class="filter-btn" data-filter="javascript">JavaScript</button>
+      <button class="filter-btn" data-filter="ui">UI/UX</button>
+    </div>
+
+    <div class="cards-grid" id="projectsGrid">
+      <article class="card project-card" data-category="javascript">
+        <div class="project-thumb thumb-1">موقـع تفاعلي</div>
+        <span class="project-tag">JavaScript</span>
+        <h3>بورتفوليو شخصي متكامل</h3>
+        <p>موقع متعدد الصفحات يدعم الوضع الليلي، فلترة المشاريع، والتحقق من النماذج.</p>
+        <a href="project-detail.html" class="btn btn-outline btn-sm">عرض التفاصيل</a>
+      </article>
+
+      <article class="card project-card" data-category="html-css">
+        <div class="project-thumb thumb-2">تصميم مطعم</div>
+        <span class="project-tag">HTML/CSS</span>
+        <h3>موقع مطعم زعفران ولهب</h3>
+        <p>واجهة عصرية لمطعم مع عرض المنيو، صفحات الحجز، وتصميم متجاوب بالكامل.</p>
+        <a href="project-detail.html" class="btn btn-outline btn-sm">عرض التفاصيل</a>
+      </article>
+
+      <article class="card project-card" data-category="javascript">
+        <div class="project-thumb thumb-3">متجر إلكتروني</div>
+        <span class="project-tag">JavaScript</span>
+        <h3>متجر تسوق بسيط</h3>
+        <p>تطبيق ويب لعرض المنتجات مع البحث الحي وسلة مشتريات تعتمد على LocalStorage.</p>
+        <a href="project-detail.html" class="btn btn-outline btn-sm">عرض التفاصيل</a>
+      </article>
+
+      <article class="card project-card" data-category="ui">
+        <div class="project-thumb thumb-4">واجهة تطبيق</div>
+        <span class="project-tag">UI/UX</span>
+        <h3>لوحة تحكم إحصائية</h3>
+        <p>تصميم واجهة Dashboard حديثة بألوان داكنة مريحة للعين وتوزيع متوازن للبطاقات.</p>
+        <a href="project-detail.html" class="btn btn-outline btn-sm">عرض التفاصيل</a>
+      </article>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-content">
+    <p>&copy; 2026 محمد فوزي محمد مصطفى — جميع الحقوق محفوظة.</p>
+    <div class="footer-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">المهارات</a>
+      <a href="projects.html">المشاريع</a>
+      <a href="contact.html">تواصل معي</a>
+    </div>
+  </div>
+</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
